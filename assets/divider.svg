@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="presentation">
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0"    stop-color="#2DE2C6" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#2DE2C6" stop-opacity="0.85"/>
+      <stop offset="0.75" stop-color="#F5B841" stop-opacity="0.85"/>
+      <stop offset="1"    stop-color="#F5B841" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#F5B841" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#F5B841" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .spark { animation: travel 5s ease-in-out infinite alternate; }
+    @keyframes travel { from { transform: translateX(0); } to { transform: translateX(900px); } }
+    @media (prefers-reduced-motion: reduce) { .spark { animation: none; } }
+  </style>
+  <rect x="0" y="11.5" width="1200" height="1.2" fill="url(#line)"/>
+  <rect x="594" y="6" width="12" height="12" transform="rotate(45 600 12)" fill="#131A2A" stroke="#F5B841" stroke-width="1.5"/>
+  <g class="spark">
+    <circle cx="150" cy="12" r="11" fill="url(#halo)"/>
+    <circle cx="150" cy="12" r="3" fill="#F5B841"/>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="t">
+  <title id="t">Signal &amp; Sand palette: Ink #0B0F19, Panel #131A2A, Signal Teal #2DE2C6, Desert Gold #F5B841, Mist #E6EDF3, Slate #8B97A8</title>
+  <style>
+    .sans { font-family: 'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+  </style>
+  <rect width="1200" height="250" rx="22" fill="#0B0F19"/>
+  <rect x="1" y="1" width="1198" height="248" rx="21" fill="none" stroke="#2DE2C6" stroke-opacity="0.2" stroke-width="1.5"/>
+
+  <g stroke="#263045" stroke-width="1.5">
+    <rect x="30"  y="30" width="180" height="120" rx="14" fill="#0B0F19"/>
+    <rect x="222" y="30" width="180" height="120" rx="14" fill="#131A2A"/>
+    <rect x="414" y="30" width="180" height="120" rx="14" fill="#2DE2C6"/>
+    <rect x="606" y="30" width="180" height="120" rx="14" fill="#F5B841"/>
+    <rect x="798" y="30" width="180" height="120" rx="14" fill="#E6EDF3"/>
+    <rect x="990" y="30" width="180" height="120" rx="14" fill="#8B97A8"/>
+  </g>
+
+  <g class="sans" font-size="17" font-weight="600" fill="#E6EDF3">
+    <text x="30"  y="182">Ink</text>
+    <text x="222" y="182">Panel</text>
+    <text x="414" y="182">Signal Teal</text>
+    <text x="606" y="182">Desert Gold</text>
+    <text x="798" y="182">Mist</text>
+    <text x="990" y="182">Slate</text>
+  </g>
+  <g class="mono" font-size="14" fill="#2DE2C6">
+    <text x="30"  y="206">#0B0F19</text>
+    <text x="222" y="206">#131A2A</text>
+    <text x="414" y="206">#2DE2C6</text>
+    <text x="606" y="206" fill="#F5B841">#F5B841</text>
+    <text x="798" y="206">#E6EDF3</text>
+    <text x="990" y="206">#8B97A8</text>
+  </g>
+  <g class="sans" font-size="13" fill="#8B97A8">
+    <text x="30"  y="228">Base background</text>
+    <text x="222" y="228">Cards &amp; surfaces</text>
+    <text x="414" y="228">Primary accent</text>
+    <text x="606" y="228">Highlight · output</text>
+    <text x="798" y="228">Primary text</text>
+    <text x="990" y="228">Secondary text</text>
+  </g>
+</svg>

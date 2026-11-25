@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Islam Sherif monogram">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0F19"/>
+      <stop offset="1" stop-color="#131A2A"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2DE2C6"/>
+      <stop offset="1" stop-color="#F5B841"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <polygon points="256,86 403.2,171 403.2,341 256,426 108.8,341 108.8,171" fill="none" stroke="url(#brand)" stroke-width="10" stroke-linejoin="round"/>
+  <g fill="#0B0F19" stroke="#2DE2C6" stroke-width="6">
+    <circle cx="256" cy="86" r="14"/>
+    <circle cx="403.2" cy="171" r="14"/>
+    <circle cx="256" cy="426" r="14"/>
+    <circle cx="108.8" cy="341" r="14"/>
+    <circle cx="108.8" cy="171" r="14"/>
+  </g>
+  <circle cx="403.2" cy="341" r="16" fill="#F5B841"/>
+  <text x="256" y="318" text-anchor="middle" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="172" font-weight="800" letter-spacing="-6" fill="#E6EDF3">IS</text>
+</svg>

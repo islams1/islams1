@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
+  <title id="t">Islam Sherif — AI Engineer</title>
+  <desc id="d">AI Engineer · GenAI · LLMs · Backend. Research-grade AI. Production-grade systems.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0F19"/>
+      <stop offset="1" stop-color="#121A2B"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="0.8" cy="0.3" r="0.5">
+      <stop offset="0" stop-color="#2DE2C6" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#2DE2C6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGold" cx="0.05" cy="1.05" r="0.45">
+      <stop offset="0" stop-color="#F5B841" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#F5B841" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2DE2C6"/>
+      <stop offset="1" stop-color="#F5B841"/>
+    </linearGradient>
+    <linearGradient id="vline" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2DE2C6" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#2DE2C6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#2DE2C6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#8B97A8" fill-opacity="0.14"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="card"><rect width="1200" height="360" rx="22"/></clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+
+
+
+    .status { animation: blink 1.8s ease-in-out infinite; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+
+    .pulse { fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 24 700; stroke-dashoffset: 24; animation: flow 3.2s linear infinite; }
+    .d2 { animation-delay: .8s; } .d3 { animation-delay: 1.6s; } .d4 { animation-delay: 2.4s; }
+    @keyframes flow { to { stroke-dashoffset: -500; } }
+
+    .node { animation: breathe 3s ease-in-out infinite; }
+    .n2 { animation-delay: .5s; } .n3 { animation-delay: 1s; } .n4 { animation-delay: 1.5s; } .n5 { animation-delay: 2s; }
+    @keyframes breathe { 0%, 100% { opacity: 1; } 50% { opacity: .3; } }
+
+    .ring { transform-box: fill-box; transform-origin: center; animation: ring 2.4s ease-out infinite; }
+    @keyframes ring { 0% { transform: scale(1); opacity: .8; } 100% { transform: scale(2.6); opacity: 0; } }
+
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <g clip-path="url(#card)">
+    <!-- background -->
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect width="1200" height="360" fill="url(#dots)"/>
+    <rect width="1200" height="360" fill="url(#glowTeal)"/>
+    <rect width="1200" height="360" fill="url(#glowGold)"/>
+    <rect x="735" y="40" width="1" height="280" fill="url(#vline)"/>
+
+    <!-- ── left: identity ── -->
+    <g>
+      <circle class="status" cx="70" cy="82" r="5" fill="#2DE2C6"/>
+      <text x="86" y="88" class="mono" font-size="16" letter-spacing="3" fill="#2DE2C6">AI ENGINEER · GENAI · LLMS · BACKEND</text>
+    </g>
+
+    <text x="60" y="170" class="sans" font-size="76" font-weight="800" letter-spacing="-1.5" fill="#E6EDF3">Islam Sherif</text>
+
+    <text x="64" y="214" class="sans" font-size="25" fill="#E6EDF3">Research-grade AI. <tspan fill="#F5B841" font-weight="600">Production-grade systems.</tspan></text>
+
+    <rect x="64" y="232" width="132" height="4" rx="2" fill="url(#brand)"/>
+
+    <g class="mono" font-size="15" text-anchor="middle">
+      <rect x="64"  y="256" width="150" height="34" rx="17" fill="#F5B841" fill-opacity="0.10" stroke="#F5B841" stroke-opacity="0.6"/>
+      <text x="139" y="278" fill="#F5B841">LLMs &amp; Agents</text>
+      <rect x="224" y="256" width="66"  height="34" rx="17" fill="#2DE2C6" fill-opacity="0.08" stroke="#2DE2C6" stroke-opacity="0.45"/>
+      <text x="257" y="278" fill="#E6EDF3">RAG</text>
+      <rect x="300" y="256" width="170" height="34" rx="17" fill="#2DE2C6" fill-opacity="0.08" stroke="#2DE2C6" stroke-opacity="0.45"/>
+      <text x="385" y="278" fill="#E6EDF3">Computer Vision</text>
+      <rect x="480" y="256" width="116" height="34" rx="17" fill="#2DE2C6" fill-opacity="0.08" stroke="#2DE2C6" stroke-opacity="0.45"/>
+      <text x="538" y="278" fill="#E6EDF3">Speech AI</text>
+      <rect x="606" y="256" width="84"  height="34" rx="17" fill="#2DE2C6" fill-opacity="0.08" stroke="#2DE2C6" stroke-opacity="0.45"/>
+      <text x="648" y="278" fill="#E6EDF3">MLOps</text>
+    </g>
+
+    <g>
+      <path d="M70 312c-4.6 0-8.2 3.5-8.2 7.9 0 5.7 8.2 13.1 8.2 13.1s8.2-7.4 8.2-13.1c0-4.4-3.6-7.9-8.2-7.9z" fill="none" stroke="#8B97A8" stroke-width="1.6"/>
+      <circle cx="70" cy="320" r="2.6" fill="#8B97A8"/>
+      <text x="88" y="327" class="mono" font-size="15" fill="#8B97A8">Based in Giza, Egypt · Shipping AI across MENA</text>
+    </g>
+
+    <!-- ── right: neural graph (query → retrieve → reason → act) ── -->
+    <text x="1140" y="56" class="mono" font-size="13" fill="#8B97A8" text-anchor="end">// research → production</text>
+
+    <path fill="none" stroke="#2DE2C6" stroke-opacity="0.16" stroke-width="1"
+      d="M790 110L890 80M790 110L890 140M790 110L890 200M790 110L890 260
+         M790 170L890 80M790 170L890 140M790 170L890 200M790 170L890 260
+         M790 230L890 80M790 230L890 140M790 230L890 200M790 230L890 260
+         M890 80L990 80M890 80L990 140M890 80L990 200M890 80L990 260
+         M890 140L990 80M890 140L990 140M890 140L990 200M890 140L990 260
+         M890 200L990 80M890 200L990 140M890 200L990 200M890 200L990 260
+         M890 260L990 80M890 260L990 140M890 260L990 200M890 260L990 260
+         M990 80L1090 170M990 140L1090 170M990 200L1090 170M990 260L1090 170"/>
+
+    <g filter="url(#glow)">
+      <path class="pulse"    stroke="#2DE2C6" d="M790 110L890 140L990 80L1090 170"/>
+      <path class="pulse d2" stroke="#F5B841" d="M790 170L890 200L990 140L1090 170"/>
+      <path class="pulse d3" stroke="#2DE2C6" d="M790 230L890 260L990 200L1090 170"/>
+      <path class="pulse d4" stroke="#F5B841" d="M790 170L890 80L990 260L1090 170"/>
+    </g>
+
+    <g fill="#0B0F19" stroke="#2DE2C6" stroke-width="2">
+      <circle cx="790" cy="110" r="7"/><circle cx="790" cy="170" r="7"/><circle cx="790" cy="230" r="7"/>
+      <circle cx="890" cy="80"  r="7"/><circle cx="890" cy="140" r="7"/><circle cx="890" cy="200" r="7"/><circle cx="890" cy="260" r="7"/>
+      <circle cx="990" cy="80"  r="7"/><circle cx="990" cy="140" r="7"/><circle cx="990" cy="200" r="7"/><circle cx="990" cy="260" r="7"/>
+    </g>
+    <g fill="#2DE2C6">
+      <circle class="node"    cx="790" cy="110" r="2.6"/><circle class="node n3" cx="790" cy="170" r="2.6"/><circle class="node n5" cx="790" cy="230" r="2.6"/>
+      <circle class="node n2" cx="890" cy="80"  r="2.6"/><circle class="node n4" cx="890" cy="140" r="2.6"/><circle class="node"    cx="890" cy="200" r="2.6"/><circle class="node n3" cx="890" cy="260" r="2.6"/>
+      <circle class="node n5" cx="990" cy="80"  r="2.6"/><circle class="node n2" cx="990" cy="140" r="2.6"/><circle class="node n4" cx="990" cy="200" r="2.6"/><circle class="node"    cx="990" cy="260" r="2.6"/>
+    </g>
+
+    <circle class="ring" cx="1090" cy="170" r="12" fill="none" stroke="#F5B841" stroke-width="2"/>
+    <circle cx="1090" cy="170" r="12" fill="#F5B841" fill-opacity="0.15" stroke="#F5B841" stroke-width="2"/>
+    <circle cx="1090" cy="170" r="5" fill="#F5B841"/>
+
+    <g class="mono" font-size="13" letter-spacing="2" fill="#8B97A8" text-anchor="middle">
+      <text x="790"  y="310">QUERY</text>
+      <text x="890"  y="310">RETRIEVE</text>
+      <text x="990"  y="310">REASON</text>
+      <text x="1090" y="310" fill="#F5B841">ACT</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="358" rx="21" fill="none" stroke="#2DE2C6" stroke-opacity="0.2" stroke-width="1.5"/>
+</svg>
