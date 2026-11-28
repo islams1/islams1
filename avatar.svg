@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="70%">
+      <stop offset="0" stop-color="#f7ecd6"/>
+      <stop offset="0.55" stop-color="#e6c891"/>
+      <stop offset="1" stop-color="#b98a45"/>
+    </radialGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c98d6f"/>
+      <stop offset="0.6" stop-color="#bb7d61"/>
+      <stop offset="1" stop-color="#a86c53"/>
+    </linearGradient>
+    <linearGradient id="neck" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7f4c39"/>
+      <stop offset="0.45" stop-color="#a26750"/>
+      <stop offset="1" stop-color="#b07358"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e1c20" stop-opacity="0.95"/>
+      <stop offset="0.5" stop-color="#1e1c20" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#1e1c20" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#302c31"/>
+      <stop offset="1" stop-color="#19171b"/>
+    </linearGradient>
+    <linearGradient id="beard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a2120"/>
+      <stop offset="1" stop-color="#1b1615"/>
+    </linearGradient>
+    <linearGradient id="suit" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#202025"/>
+      <stop offset="0.5" stop-color="#121214"/>
+      <stop offset="1" stop-color="#1b1b1f"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff3d6"/>
+      <stop offset="0.5" stop-color="#d9b06a"/>
+      <stop offset="1" stop-color="#a87a35"/>
+    </linearGradient>
+    <clipPath id="circle"><circle cx="256" cy="256" r="256"/></clipPath>
+    <clipPath id="head">
+      <path d="M184 198 C184 138 214 106 256 106 C298 106 328 138 328 198 L325 248 C319 298 288 336 256 336 C224 336 193 298 187 248 Z"/>
+    </clipPath>
+    <clipPath id="eyeL"><path d="M209 206 C215 195 236 194 243 205 C236 211 216 212 209 206 Z"/></clipPath>
+    <clipPath id="eyeR"><path d="M269 205 C276 194 297 195 303 206 C296 212 276 211 269 205 Z"/></clipPath>
+    <clipPath id="mouth"><path d="M231 286 C244 290 268 290 281 286 C277 298 267 303 256 303 C245 303 235 298 231 286 Z"/></clipPath>
+    <filter id="soft" x="-5%" y="-5%" width="110%" height="110%">
+      <feGaussianBlur stdDeviation="0.5"/>
+    </filter>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#circle)">
+    <!-- background: warm cream & gold, inspired by the hall in the photo -->
+    <rect width="512" height="512" fill="url(#bg)"/>
+    <g fill="#fffaf0" opacity="0.75">
+      <circle cx="96" cy="120" r="3"/>
+      <circle cx="120" cy="96" r="2"/>
+      <circle cx="410" cy="110" r="3"/>
+      <circle cx="390" cy="86" r="2"/>
+      <circle cx="430" cy="140" r="1.6"/>
+      <circle cx="78" cy="150" r="1.6"/>
+    </g>
+
+    <!-- ===== body (moved up so the neck is shorter) ===== -->
+    <g transform="translate(0,-16)">
+      <!-- neck -->
+      <path d="M220 300 L292 300 L296 398 L216 398 Z" fill="url(#neck)"/>
+      <!-- black suit jacket -->
+      <path d="M62 520 C68 450 120 414 204 390 L308 390 C392 414 444 450 450 520 Z" fill="url(#suit)"/>
+      <!-- white shirt -->
+      <path d="M210 390 L302 390 L288 470 L256 505 L224 470 Z" fill="#f4f1ee"/>
+      <!-- open collar: skin V -->
+      <path d="M232 380 L280 380 L256 432 Z" fill="#a26750"/>
+      <!-- collars -->
+      <path d="M233 374 L255 432 L225 426 L210 396 Z" fill="#ffffff" stroke="#d6cfca" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M279 374 L257 432 L287 426 L302 396 Z" fill="#ffffff" stroke="#d6cfca" stroke-width="1.5" stroke-linejoin="round"/>
+      <!-- black vest -->
+      <path d="M194 404 L236 446 L256 502 L276 446 L318 404 L326 520 L186 520 Z" fill="#1a1a1e"/>
+      <path d="M236 446 L256 502 L276 446" fill="none" stroke="#2e2e34" stroke-width="2"/>
+      <!-- lapels -->
+      <path d="M204 390 L244 520 L216 520 L172 446 L189 433 L177 418 Z" fill="#222227" stroke="#35353c" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M308 390 L268 520 L296 520 L340 446 L323 433 L335 418 Z" fill="#222227" stroke="#35353c" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+
+    <!-- ===== head (slightly enlarged) ===== -->
+    <g transform="translate(256 226) scale(1.07) translate(-256 -226)">
+      <!-- ears -->
+      <ellipse cx="184" cy="226" rx="13" ry="22" fill="#b97b5f"/>
+      <ellipse cx="328" cy="226" rx="13" ry="22" fill="#a56a51"/>
+      <path d="M181 214 C176 220 177 232 183 238" fill="none" stroke="#8a5641" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M331 214 C336 220 335 232 329 238" fill="none" stroke="#7b4937" stroke-width="2.5" stroke-linecap="round"/>
+
+      <!-- face -->
+      <path d="M184 198 C184 138 214 106 256 106 C298 106 328 138 328 198 L325 248 C319 298 288 336 256 336 C224 336 193 298 187 248 Z" fill="url(#skin)"/>
+
+      <!-- faded sides -->
+      <g clip-path="url(#head)">
+        <path filter="url(#blur)" d="M176 140 C188 137 198 137 207 141 C202 162 199 192 198 240 L176 242 Z" fill="url(#fade)"/>
+        <path filter="url(#blur)" d="M336 140 C324 137 314 137 305 141 C310 162 313 192 314 240 L336 242 Z" fill="url(#fade)"/>
+      </g>
+
+      <!-- top hair: short, slightly lifted at the front -->
+      <path d="M190 176 C184 126 214 90 258 88 C302 86 332 122 324 176 C320 160 314 150 304 145 C296 137 286 132 274 133 C264 128 254 130 246 133 C236 131 224 134 214 140 C202 146 194 158 190 176 Z" fill="url(#hair)"/>
+      <g fill="none" stroke="#423d43" stroke-width="2" stroke-linecap="round" opacity="0.85">
+        <path d="M212 118 C226 104 248 98 272 99"/>
+        <path d="M224 127 C240 114 262 109 286 112"/>
+        <path d="M284 102 C300 107 312 117 317 131"/>
+        <path d="M201 138 C205 126 211 118 221 110"/>
+      </g>
+
+      <!-- eyebrows -->
+      <path d="M205 191 C213 180 232 177 247 183 L246 190 C232 185 218 186 208 195 Z" fill="#1b1719"/>
+      <path d="M307 191 C299 180 280 177 265 183 L266 190 C280 185 294 186 304 195 Z" fill="#1b1719"/>
+
+      <!-- eyes -->
+      <path d="M209 206 C215 195 236 194 243 205 C236 211 216 212 209 206 Z" fill="#f6efe9"/>
+      <g clip-path="url(#eyeL)">
+        <circle cx="226" cy="203" r="7.5" fill="#4a2b1a"/>
+        <circle cx="226" cy="203" r="3.8" fill="#120a06"/>
+        <circle cx="228.5" cy="200.5" r="1.8" fill="#ffffff"/>
+      </g>
+      <path d="M208 206 C215 194 236 193 244 205" fill="none" stroke="#1d1412" stroke-width="3" stroke-linecap="round"/>
+
+      <path d="M269 205 C276 194 297 195 303 206 C296 212 276 211 269 205 Z" fill="#f6efe9"/>
+      <g clip-path="url(#eyeR)">
+        <circle cx="286" cy="203" r="7.5" fill="#4a2b1a"/>
+        <circle cx="286" cy="203" r="3.8" fill="#120a06"/>
+        <circle cx="288.5" cy="200.5" r="1.8" fill="#ffffff"/>
+      </g>
+      <path d="M268 205 C276 193 297 194 304 206" fill="none" stroke="#1d1412" stroke-width="3" stroke-linecap="round"/>
+
+      <!-- smile creases under eyes -->
+      <path d="M214 214 C222 218 232 218 240 213" fill="none" stroke="#985d47" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/>
+      <path d="M272 213 C280 218 290 218 298 214" fill="none" stroke="#8a5641" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/>
+
+      <!-- nose -->
+      <path d="M263 206 C264 222 267 236 268 247" fill="none" stroke="#935d48" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+      <path d="M246 248 C241 253 244 260 250 259 C253 263 259 263 262 259 C268 260 271 253 266 248" fill="none" stroke="#7b4937" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- short, trimmed beard with mustache -->
+      <path filter="url(#soft)" fill="url(#beard)" d="M185 228 L194 228 C196 252 205 269 220 280 C224 274 236 268 256 268 C276 268 288 274 292 280 C307 269 316 252 318 228 L327 228 L326 250 C320 302 289 341 256 341 C223 341 192 302 186 250 Z"/>
+
+      <!-- smile -->
+      <path d="M231 286 C244 290 268 290 281 286 C277 298 267 303 256 303 C245 303 235 298 231 286 Z" fill="#4a1f1a"/>
+      <g clip-path="url(#mouth)">
+        <rect x="228" y="285" width="56" height="9" fill="#fbf8f4"/>
+        <path d="M242 288 V294 M249 289 V295 M256 289 V295 M263 289 V295 M270 288 V294" stroke="#e1dad4" stroke-width="1"/>
+      </g>
+      <!-- lower lip -->
+      <path d="M238 300 C248 306 264 306 274 300 C268 309 244 309 238 300 Z" fill="#8a4f41"/>
+    </g>
+  </g>
+
+  <!-- gold ring -->
+  <circle cx="256" cy="256" r="252" fill="none" stroke="url(#ring)" stroke-width="7"/>
+</svg>
